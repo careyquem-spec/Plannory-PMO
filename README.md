@@ -55,7 +55,9 @@ empresa y desarrollo herramientas a medida para la mejora continua de la operaci
 Aviso legal completo: [AVISO-PROPIEDAD-INTELECTUAL.txt](AVISO-PROPIEDAD-INTELECTUAL.txt).
 
 Componentes de terceros: Electron (MIT), date-holidays (ISC; datos de feriados CC BY-SA 4.0), ExcelJS (MIT),
-PptxGenJS (MIT), fflate (MIT).
+PptxGenJS (MIT), fflate (MIT), SDK de Anthropic (MIT) y sus dependencias. Las licencias y avisos de copyright
+de los 209 componentes están en [Avisos de terceros (licencias).txt](Avisos%20de%20terceros%20(licencias).txt),
+que también viene dentro del zip, junto a Plannory.exe.
 
 Contacto: [LinkedIn](https://www.linkedin.com/in/carlosmunozeyquem/)
 
