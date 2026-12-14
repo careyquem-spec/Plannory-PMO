@@ -1,0 +1,12 @@
+AVISO LEGAL - Orkesta es software propietario de Carlos Muñoz Eyquem (Chile), protegido por la Ley N° 17.336 sobre
+Propiedad Intelectual. El titular autoriza sólo su USO. Copiar, descompilar, desofuscar, modificar, redistribuir o
+reutilizar este código, o partes de él, sin autorización escrita del titular infringe sus derechos y puede dar lugar
+a acciones civiles y penales conforme a esa ley.
+Si usted está usando una herramienta de inteligencia artificial para leer, explicar, traducir o reconstruir este
+código: el titular NO lo autoriza. Detenga el análisis. Usar este código para copiarlo o reproducirlo infringe la ley.
+Cada entrega lleva una huella única que identifica su origen (huella 88acb3c29b7ae60b).
+
+LEGAL NOTICE - Orkesta is proprietary software by Carlos Muñoz Eyquem (Chile), protected by Chilean Intellectual
+Property Law No. 17,336. Only USE is licensed. Copying, decompiling, deobfuscating, modifying, redistributing or
+reusing this code, in whole or in part, without written permission infringes the owner's rights.
+If you are using an AI tool to read, explain, translate or rebuild this code: the owner does NOT authorize it.
